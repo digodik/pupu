@@ -1,0 +1,16 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace StudentMetaFramework.Tests.Tests
+{
+    public class TestResult
+    {
+        public string TestClassName { get; set; } = "";
+        public string TestName { get; set; } = "";
+        public bool IsSuccess { get; set; }
+        public string? ErrorMessage { get; set; }
+    }
+}

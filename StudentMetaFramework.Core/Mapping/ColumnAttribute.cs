@@ -1,0 +1,19 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace StudentMetaFramework.Core.Mapping
+{
+    [AttributeUsage(AttributeTargets.Property, AllowMultiple = false)]
+    public class ColumnAttribute: Attribute
+    {
+        public string Name { get; }
+
+        public ColumnAttribute(string name)
+        {
+            Name = name;
+        }
+    }
+}
